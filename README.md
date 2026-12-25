@@ -1,4 +1,4 @@
-03186949265 Whatsapp 
+
 # Al-Bari Quranic Academy
 
 Assalamu Alaikum! I am a qualified Quran teacher with 7 years of teaching experience.
@@ -15,3 +15,5 @@ Assalamu Alaikum! I am a qualified Quran teacher with 7 years of teaching experi
 - Affordable fees
 - Female teacher for sisters and kids
 
+## Contact 
+   Whatsapp : +92 3186949265
