@@ -1,15 +1,15 @@
 
-#Al-Bari Quranic Academy
+# Al-Bari Quranic Academy
 
 Assalamu Alaikum! I am a qualified Quran teacher with 7 years of teaching experience.
 
-##Our Courses
+## Our Courses
 - Noorani Qaida for Kids
 - Nazra Quran with Tajweed
 - Tafseer-ul-Quran
 - Daily Duas and Namaz
 
-##Why Choose Us?
+## Why Choose Us?
 - One-to-one online classes
 - Flexible timings
 - Affordable fees
