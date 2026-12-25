@@ -1,4 +1,4 @@
-03186949265
+03186949265 Whatsapp 
 # Al-Bari Quranic Academy
 
 Assalamu Alaikum! I am a qualified Quran teacher with 7 years of teaching experience.
